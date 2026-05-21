@@ -1,0 +1,36 @@
+Update backend/app/main.py.
+
+In the import block, add:
+
+thread_summary,
+churn,
+training_data,
+ws
+
+Example:
+
+from app.api import (
+    ingest,
+    threads,
+    dashboard,
+    rag,
+    agent,
+    analytics,
+    contacts,
+    status,
+    audit,
+    intelligence,
+    drafts,
+    respond,
+    thread_summary,
+    churn,
+    training_data,
+    ws
+)
+
+Then below the existing app.include_router(...) lines, add:
+
+app.include_router(thread_summary.router)
+app.include_router(churn.router)
+app.include_router(training_data.router)
+app.include_router(ws.router)

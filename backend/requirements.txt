@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+google-genai
+chromadb
+sentence-transformers
+numpy
+pandas
+httpx
+beautifulsoup4
