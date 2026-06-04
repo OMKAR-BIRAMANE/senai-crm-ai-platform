@@ -279,26 +279,7 @@ Copy it to the project root before submission if desired.
 - Authentication and RBAC are not implemented.
 - Free Gemini quota can rate-limit; mock fallback ensures stability.
 
-## Demo Recording
 
-See:
-
-```text
-docs/demo_script.md
-```
-
-Recommended walkthrough:
-
-1. Start backend.
-2. Seed RAG.
-3. Replay email stream.
-4. Show dashboard stats.
-5. Show RAG search.
-6. Show Bob dry-run.
-7. Show Karen dry-run and reputation endpoint.
-8. Show GDPR dry-run.
-9. Show ransomware dry-run.
-10. Show frontend dashboard and analytics.
 
 ## Submission Checklist
 
